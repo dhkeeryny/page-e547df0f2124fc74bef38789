@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wanchengwljc.com/sitemap.xml

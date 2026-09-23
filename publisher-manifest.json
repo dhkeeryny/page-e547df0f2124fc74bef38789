@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "923d7dde0469720833fdec1f",
+  "owner": "dhkeeryny",
+  "repo": "page-e547df0f2124fc74bef38789",
+  "title": "天天极客",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e547df0f2124fc74bef38789",
+      "a": "天天极客",
+      "b": "2027最新官网",
+      "entity": "天天极客",
+      "brand": "天天极客",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4b1de593e0a1a2d53bd1aa41ec5bc9e706fe519a6dfd150f0ad722f70b71a42c",
+      "content": {
+        "primary_entity": "天天极客",
+        "keyword1": "天天极客",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows、macOS、Android、iOS 与路由器各有对应版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后到客户端页面下载对应版本，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置天天极客",
+          "AI_DESCRIPTION": "，天天极客提供基础版、旗舰版与团队版三档套餐，按设备数量与月流量区分：基础版 100GB 支持 3 台设备，旗舰版 300GB 支持 5 台设备并含 IPLC 专线，团队版 1000GB 支持 20 台设备。年付可节省两个月费用，订阅导入后按各客户端文档完成配置。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期三方面对照套餐，能更快找到合适的一档。",
+          "AI_FEATURES_TITLE": "按需求挑套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合手机与笔记本日常切换。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线与流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，提供高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "轻量使用选基础版",
+          "AI_FEATURE_TITLE_2": "多人多设备选旗舰版",
+          "AI_FEATURE_TITLE_3": "团队协作选团队版",
+          "AI_GUIDE_INTRO": "三步完成从套餐选择到订阅导入的配置流程。",
+          "AI_GUIDE_TITLE": "配置流程",
+          "AI_HERO_INTRO": "天天极客提供多档海外加速套餐，覆盖个人到团队的使用规模。基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并优化游戏与流媒体线路，团队版每月 1000GB 支持 20 台设备。年付方案按十个月计价，套餐内流量与设备数在订阅周期内固定。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备规模",
+          "AI_HIGHLIGHT_1": "基础版 100GB 支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版按流量和设备数分档，年付均按十个月计价。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版、团队版中选择一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限与流量额度，确认是否覆盖当前使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按客户端文档完成剩余配置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "天天极客套餐速览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "天天极客的套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "支持从低档套餐升级至更高档位，补差价后即可使用新套餐权益，具体操作可在用户中心完成。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时在多台设备使用吗？",
+          "AI_FAQ_ANSWER_2": "不同套餐允许的同时在线设备数量不同，基础版 3 台、旗舰版 5 台、团队版 20 台，超出会相互挤下线。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付一次性支付全年费用，月均价格低于月付。基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元。",
+          "AI_FAQ_QUESTION_4": "订阅链接导入后节点不显示怎么办？",
+          "AI_FAQ_ANSWER_4": "先检查订阅链接是否完整复制，再在客户端中手动触发一次订阅更新；若仍不显示，可更换网络环境后重试。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 流量和 20 台设备在线，适合小型团队共享、多设备同步以及需要高带宽节点的场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wanchengwljc.com",
+    "host": "wanchengwljc.com"
+  },
+  "file_hashes": {
+    "index.html": "ef5bf3b96135eb93ee39e197b6abde4b919087611580e049743aa9ac4fc092e5",
+    "sitemap.xml": "02b5933241573f40d63b5de351200a24ed43ebfffda0797d086b0df26b7bdc04",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a292fed56bc1a525685c2cfce575113c9cbeb0ae3db699b7b95dffd72af61789",
+    "robots.txt": "d621f108a3b6119e9a14c9e1191cdf63c51f8a36ec022b107c1e02f213ecb8ba",
+    "bbf592b716bfa40e5c12ffdd2c10fe08.txt": "7c640d135d1f83c76a259dbd5a7dc9f14df6bdf67cc2d544efe0ca712a00d5c1"
+  },
+  "revision": "f5a11fa1da51b433885d67fbeef481dba17444825092449c941f5742bd93cebd"
+}
